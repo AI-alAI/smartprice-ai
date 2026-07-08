@@ -1,0 +1,20 @@
+[project]
+name = "smartprice-ai"
+version = "0.1.0"
+description = "AI-powered price comparison platform"
+authors = [
+    {name = "SmartPrice AI Team"}
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+asyncio_mode = "auto"

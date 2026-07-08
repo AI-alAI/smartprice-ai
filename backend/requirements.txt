@@ -1,0 +1,37 @@
+# FastAPI and Server
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Database
+sqlalchemy
+aiosqlite
+alembic
+
+# Authentication
+python-jose[cryptography]
+passlib[bcrypt]
+python-dotenv
+
+# Validation
+pydantic
+pydantic-settings
+email-validator
+
+# Scraping
+playwright
+beautifulsoup4
+requests
+lxml
+
+# AI
+openai
+
+# Utilities
+python-dateutil
+pytz
+
+# Testing
+pytest
+pytest-asyncio
+httpx

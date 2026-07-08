@@ -1,0 +1,16 @@
+{
+  "name": "smartprice-ai",
+  "version": "1.0.0",
+  "description": "AI-powered price comparison platform",
+  "scripts": {
+    "install:backend": "cd backend && python -m venv venv && .\\venv\\Scripts\\pip install -r requirements.txt && .\\venv\\Scripts\\alembic upgrade head",
+    "install:frontend": "cd frontend && npm install",
+    "postinstall": "npm run install:backend && npm run install:frontend",
+    "dev:backend": "cd backend && .\\venv\\Scripts\\uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

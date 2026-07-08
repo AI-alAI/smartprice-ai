@@ -1,0 +1,30 @@
+# Alembic Migrations
+
+This directory contains Alembic migration files for the SmartPrice AI database.
+
+## Running Migrations
+
+To create a new migration:
+```bash
+alembic revision --autogenerate -m "description of changes"
+```
+
+To apply migrations:
+```bash
+alembic upgrade head
+```
+
+To rollback one migration:
+```bash
+alembic downgrade -1
+```
+
+To view current migration version:
+```bash
+alembic current
+```
+
+To view migration history:
+```bash
+alembic history
+```
